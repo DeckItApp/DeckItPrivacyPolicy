@@ -27,7 +27,7 @@ To create and maintain your account.
 
 To allow you to create, share, and manage decks.
 
-To enforce our Terms of Service.
+To enforce our [Terms of Service](../../../DeckItTermsOfService).
 
 To improve app performance and security.
 
